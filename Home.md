@@ -1,6 +1,8 @@
 # Dark Cave Wiki
-## Download Instructions
+## Download/Playing Instructions
 To download Dark Cave, download the latest DAL version and then run it.
+To play this online, please go to this repl link: https://repl.it/@DaveedDigs/DarkCave-SV 
+YOU MAY NOT reproduce this game without crediting me and this github! 
 ## Contribute
 To contribute, create a request to push stuff. You may develop this anyway you want.
 ## Rights
