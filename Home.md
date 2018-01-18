@@ -5,6 +5,7 @@ To play this online, please go to this repl link: https://repl.it/@DaveedDigs/Da
 YOU MAY NOT reproduce this game without crediting me and this github! 
 ## Contributers
 ~ Nat K. [Storyboard + Art]
+
 To contribute, create a request to push stuff. You may develop this anyway you want.
 ## Rights
 You may copy this but you must give credit to DaveedDigs and this GitHub page!
