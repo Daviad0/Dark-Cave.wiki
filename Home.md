@@ -9,5 +9,6 @@ YOU MAY NOT reproduce this game without crediting me and this github!
 To contribute, create a request to push stuff. You may develop this anyway you want.
 ## Rights
 You may copy this but you must give credit to DaveedDigs and this GitHub page!
+You may NOT take off any credits in the game that are given to Nat (Storyboarder) or Daveed (Coder)
 ## Color Mode
 Color mode has bugs and has not been figured out yet. Contact me if you find a way to use it!
