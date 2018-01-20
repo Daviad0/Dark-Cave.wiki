@@ -12,3 +12,7 @@ You may copy this but you must give credit to DaveedDigs and this GitHub page!
 You may **NOT** take off any credits in the game that are given to Nat (Storyboarder) or Daveed (Coder)
 ## Color Mode
 Color mode has bugs and has not been figured out yet. Contact me if you find a way to use it!
+## Github Workers
+These are the staff who will look over issues and make update announcements:
+
+* HDLOfficial **(Project Owner)**
